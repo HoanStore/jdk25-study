@@ -23,6 +23,8 @@ class Employee extends Person {
         this.name = name;
     }
 
+
+
     public static void main(String[] args) {
         var emp = new Employee("Alice", 35);
         System.out.println("Person age set: " + emp.age);
